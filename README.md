@@ -30,7 +30,7 @@
    curl http://localhost:8080/healthz/ready
    ```
 
-Стан контейнера показує `docker compose ps`, логи — `docker compose logs -f`. Зупинити й видалити контейнер (локальний Екстермінатус):
+Стан контейнера показує `docker compose ps`, логи - `docker compose logs -f`. Зупинити й видалити контейнер (локальний Екстермінатус):
 
 ```bash
 docker compose down
